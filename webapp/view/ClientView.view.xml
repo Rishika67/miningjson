@@ -1,0 +1,40 @@
+<mvc:View controllerName="app.miningproject.controller.ClientView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+  
+        <Page title="Springhill Mine Company">
+        <headerContent>
+			
+	    <Button icon="sap-icon://action" tooltip="Share" press="onDetailView"/>
+		</headerContent>
+        <subHeader>
+			<OverflowToolbar>
+				<SearchField search="onSeach" liveChange="onSeach" class="sapUiSmallMargin"/>
+			</OverflowToolbar>
+		</subHeader>
+         <content>  
+
+        <List items="{MiningModel>/locations}" id="idListCtrl" mode="SingleSelectMaster" selectionChange="onItemSelect">
+        <items>
+        <ObjectListItem title="{MiningModel>name}" icon="{MiningModel>image}" >
+        <attributes>
+		<ObjectAttribute text="{MiningModel>year}" title="Year"></ObjectAttribute>
+		<ObjectAttribute text="{MiningModel>achievement}" title="Achievement"></ObjectAttribute>
+		</attributes>
+        <firstStatus>
+		<ObjectStatus  text="{MiningModel>status}" title="Status" ></ObjectStatus> 
+		</firstStatus>
+        
+        </ObjectListItem>
+       
+        </items>
+        </List>
+        </content>
+        
+        </Page>
+   
+</mvc:View>
+
+ 
+       
+    

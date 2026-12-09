@@ -1,0 +1,129 @@
+<mvc:View controllerName="app.miningproject.controller.DetailView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m" xmlns:layout="sap.ui.layout" xmlns:comp="sap.ui.comp.filterbar">
+  
+    <Page title="Details of the location">
+        <content>
+            <Table>
+                <columns>
+                    <Column>
+                        <Label text="Attribute"/>
+                    </Column>
+                    <Column>
+                        <Label text="Value"/>
+                    </Column>
+                    <Column>
+                        <Label text="Icon"/>
+                    </Column>
+                </columns>
+                <items >
+                    <ColumnListItem >
+                        <cells>
+                            <Text text="Resources"/>
+                            <Text text="{MiningModel>resources}"/>
+                            
+                        </cells>
+                    </ColumnListItem>
+                    <ColumnListItem>
+                        <cells>
+                            <Text text="Cost"/>
+                            <Text text="{MiningModel>cost}"/>
+                          
+                        </cells>
+                    </ColumnListItem>
+                    <ColumnListItem>
+                        <cells>
+                            <Text text="Man Required"/>
+                            <Text text="{MiningModel>man_days}"/>
+                           
+                        </cells>
+                    </ColumnListItem>
+                    <ColumnListItem>
+                        <cells>
+                            <Text text="Probability"/>
+                            <Text text="{MiningModel>probability}"/>
+                            
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+
+            <IconTabBar>
+             <items>
+                <IconTabFilter icon="sap-icon://information">
+                <Table items="{MiningModel>/yield}" id="idMiningTab">
+                <columns>
+                <Column>
+                <Text text="Resources" ></Text>
+                </Column>
+                <Column>
+                <Text text="yield for resource1"></Text>
+                </Column>
+                <Column>
+                <Text text="yield for resource2"></Text>
+                </Column>
+                </columns>
+                <ColumnListItem>
+                <cells>
+                <Text text="{MiningModel>resources}" ></Text>
+                <Text text="{MiningModel>R1}" ></Text>
+                <Text text="{MiningModel>R2}" ></Text>
+               
+                </cells>
+                </ColumnListItem>
+                </Table>
+                </IconTabFilter>
+             
+             
+           
+           
+                 
+             
+                <IconTabFilter icon="sap-icon://supplier">
+ 
+                <Label text="location" class="sapUiSmallMargin"></Label>
+                <Input id="idInptlocation" width="200px" liveChange="onFilter"></Input>
+                <!-- <Label text="Depth"></Label>
+                <Input id="idInptdepth" width="200px" liveChange="onFilter"></Input>   -->
+ 
+                <Table items="{MiningModel>/data}" id="idMTab">
+                <columns>
+                <Column>
+                <Text text="LOCATION_ID"></Text>
+                </Column>
+                <Column>
+                <Text text="COORDINATES(latitude)"></Text>
+               
+                </Column>
+                <Column>
+                <Text text="COORDINATES(longitude)"></Text>
+               
+                </Column>
+                <Column>
+                <Text text="DEPTH"></Text>
+ 
+                </Column>
+               
+                </columns>
+                <ColumnListItem>
+                <cells>
+               
+                <Text text="{MiningModel>location_id}"></Text>
+                <Text text="{MiningModel>coordinates/latitude}"></Text>
+                <Text text="{MiningModel>coordinates/longitude}"></Text>
+                <Text text="{MiningModel>depth}"></Text>
+               
+ 
+                </cells>
+                </ColumnListItem>
+                </Table>
+                </IconTabFilter>
+                </items>
+                </IconTabBar>
+             
+           
+ 
+ 
+        </content>
+    </Page>
+</mvc:View>

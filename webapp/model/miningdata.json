@@ -1,0 +1,282 @@
+{
+    "locations": [
+        {
+            "name": "Kudremukh Iron Ore Mine",
+            "resources": ["Gold","Silver"],
+            "image": "https://static.vecteezy.com/system/resources/previews/000/440/946/original/vector-location-icon.jpg",
+            "man_days": 120,
+            "cost": 890000,
+            "status": "active",
+             "year": 1990,
+            "achievement": "Reached 1000 ounces of gold production",
+            "probability": 0.75,
+            "icon":"https://tse4.mm.bing.net/th/id/OIP.I5nZGvrWZpyuKEOcCwBC6QHaEb?rs=1&pid=ImgDetMain.jpg"
+          },
+          {
+            "name": "Bailadila Iron Ore Mine",
+            "resources": ["Copper", "Iron"],
+            "image": "https://static.vecteezy.com/system/resources/previews/000/440/946/original/vector-location-icon.jpg",
+            "cost": 750000,
+            "man_days": 150,
+            "status": "Inactive",
+            "year": 2000,
+            "achievement": "Implemented advanced safety protocols",
+            "probability": 0.85
+          },
+          {
+            "name": "Joda East Iron Ore Mine",
+            "resources": ["Platinum", "Nickel"],
+            "image": "https://static.vecteezy.com/system/resources/previews/000/440/946/original/vector-location-icon.jpg",
+            "cost": 600000,
+            "man_days": 100,
+            "status": "Inactive",
+            "year": 2024,
+            "achievement": "Awarded Best Sustainable Mining Operation",
+            "probability": 0.65
+          },
+          {
+            "name": "Hutti Gold Mine",
+            "resources": ["Uranium", "Zinc"],
+            "image": "https://static.vecteezy.com/system/resources/previews/000/440/946/original/vector-location-icon.jpg",
+            "cost": 900000,
+            "man_days": 200,
+            "status": "Inactive",
+            "year": 2015,
+            "achievement": "Achieved zero accident rate for the year",
+            "probability": 0.90
+          },
+          {
+            "name": "Singhbhum Copper Mine",
+            "resources": ["Aluminum", "Lead"],
+            "image": "https://static.vecteezy.com/system/resources/previews/000/440/946/original/vector-location-icon.jpg",
+            "cost": 450000,
+            "man_days": 110,
+            "status": "active",
+            "year": 2020,
+            "achievement": "Surpassed 5000 ounces of gold production",
+            "probability": 0.70
+          },
+          {
+            "name": "Khetri Copper Mine ",
+            "resources": ["Tin", "Cobalt"],
+            "image": "https://static.vecteezy.com/system/resources/previews/000/440/946/original/vector-location-icon.jpg",
+            "cost": 800000,
+            "man_days": 160,
+            "status": "active",
+            "year": 2022,
+            "achievement": "Completed environmental restoration project",
+            "probability": 0.80
+          },
+          {
+            "name": "Panna Diamond Mine ",
+            "resources": ["Lithium", "Magnesium"],
+            "image": "https://static.vecteezy.com/system/resources/previews/000/440/946/original/vector-location-icon.jpg",
+            "cost": 550000,
+            "man_days": 130,
+            "status": "Inactive",
+            "year": 2015,
+            "achievement": "Achieved zero accident rate for the year",
+            "probability": 0.60
+          },
+          {
+            "name": "Balaghat Manganese Mine",
+            "resources": ["Titanium", "Chromium"],
+            "image": "https://static.vecteezy.com/system/resources/previews/000/440/946/original/vector-location-icon.jpg",
+            "cost": 700000,
+            "man_days": 140,
+            "status": "active",
+            "year": 2021,
+            "achievement": "Reached 1000 ounces of gold production",
+            "probability": 0.75
+          },
+          {
+            "name": "Koraput Bauxite Mine",
+            "resources": ["Manganese", "Vanadium"],
+            "image": "https://static.vecteezy.com/system/resources/previews/000/440/946/original/vector-location-icon.jpg",
+            "cost": 650000,
+            "man_days": 120,
+            "status": "Inactive",
+            "year":"2016",
+            "achievement": "Surpassed 5000 ounces of gold production",
+            "probability": 0.68
+          },
+          {
+            "name": "Ratnagiri Bauxite Mine ",
+            "resources": ["Bauxite", "Molybdenum"],
+            "image": "https://static.vecteezy.com/system/resources/previews/000/440/946/original/vector-location-icon.jpg",
+            "cost": 720000,
+            "man_days": 150,
+            "status": "active",
+            "year": 2022,
+            "achievement": "Surpassed 5000 ounces of gold production",
+            "probability": 0.77
+          }
+          
+    ],
+    "data":[
+        {
+            "location_id": "Site Alpha",
+            "coordinates": {
+              "latitude": 34.0522,
+              "longitude": -118.2437
+            },
+            "depth": 300
+        
+          },
+          {
+            "location_id": "Site Bravo",
+            "coordinates": {
+              "latitude": 40.7128,
+              "longitude": -74.0060
+            },
+            "depth": 250
+           
+            
+          },
+          {
+            "location_id": "Site Charlie",
+            "coordinates": {
+              "latitude": 51.5074,
+              "longitude": -0.1278
+            },
+            "depth": 400
+            
+          },
+          {
+            "location_id": "Site Delta",
+            "coordinates": {
+              "latitude": 37.7749,
+              "longitude": -122.4194
+            },
+            "depth": 350
+           
+          },
+          {
+            "location_id": "Site Echo",
+            "coordinates": {
+              "latitude": 48.8566,
+              "longitude": 2.3522
+            },
+            "depth": 280
+          },
+          {
+            "location_id": "Site Foxtrot",
+            "coordinates": {
+              "latitude": 35.6895,
+              "longitude": 139.6917
+            },
+            "depth": 400
+            
+          },
+          {
+            "location_id": "Site Golf",
+            "coordinates": {
+              "latitude": -33.8688,
+              "longitude": 151.2093
+            },
+            "depth": 320
+          },
+          {
+            "location_id": "Site Hotel",
+            "coordinates": {
+              "latitude": 55.7558,
+              "longitude": 37.6173
+            },
+            "depth": 290
+          },
+          {
+            "location_id": "Site India",
+            "coordinates": {
+              "latitude": 34.0522,
+              "longitude": -118.2437
+            },
+            "depth": 370
+          },
+          {
+            "location_id": "Site Juliet",
+            "coordinates": {
+              "latitude": 51.5074,
+              "longitude": -0.1278
+            },
+            "depth": 310
+
+          }
+          
+
+    ],
+
+    "yield": [
+
+            {
+
+              "name": "Kudremukh Iron Ore Mine",
+              "resources": ["Gold","Silver"],
+              "R1": 500,
+              "R2": 1000
+            },
+            {
+              "name": "Bailadila Iron Ore Mine",
+              "resources": ["Copper", "Iron"],
+             "R1": 800,
+             "R2": 1500
+            },
+            {
+              "name": "Joda East Iron Ore Mine",
+              "resources": ["Platinum", "Nickel"],
+              "R1": 300,
+              "R2": 700
+            },
+            {
+              "name": "Hutti Gold Mine",
+              "resources": ["Uranium", "Zinc"],
+              "R1": 500,
+              "R2": 1000
+            },
+             {
+              "name": "Singhbhum Copper Mine",
+              "resources": ["Aluminum", "Lead"],
+              "R1": 700,
+              "R2": 1400
+            },
+            {
+              "name": "Khetri Copper Mine ",
+              "resources": ["Tin", "Cobalt"],
+                "R1": 700,
+                "R2": 1400
+              },
+              {
+                "name": "Panna Diamond Mine ",
+                "resources": ["Lithium", "Magnesium"],
+                "R1": 700,
+                "R2": 1400
+              },
+              {
+                "name": "Balaghat Manganese Mine",
+                "resources": ["Titanium", "Chromium"],
+                "R1": 900,
+                "R2": 1800
+              },
+      
+
+
+             {
+              "name": "Koraput Bauxite Mine",
+              "resources": ["Manganese", "Vanadium"],
+              "R1": 800,
+              "R2": 1600
+            },
+
+            {
+              "name": "Ratnagiri Bauxite Mine ",
+              "resources": ["Bauxite", "Molybdenum"],
+            "R1":750,
+            "R2": 1500
+            }
+           
+    
+    
+    
+    ]
+
+  }
+  
